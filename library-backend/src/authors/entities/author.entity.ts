@@ -1,6 +1,6 @@
 import { Entity, Column, PrimaryGeneratedColumn } from "typeorm";
 
-@Entity('AUTHORS')
+@Entity('authors')
 export class Author {
     @PrimaryGeneratedColumn()
     authorId: number;

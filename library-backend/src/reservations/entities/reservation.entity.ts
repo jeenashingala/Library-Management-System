@@ -8,7 +8,7 @@ export enum ReservationStatus {
   COMPLETED = 'Completed',
 }
 
-@Entity('Reservations')
+@Entity('reservations')
 export class Reservation {
   @PrimaryGeneratedColumn()
   ReservationId: number;

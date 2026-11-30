@@ -7,7 +7,7 @@ export enum IssueStatus {
   OVERDUE = 'Overdue',
 }
 
-@Entity('BookIssues')
+@Entity('bookissues')
 export class Bookissue {
   @PrimaryGeneratedColumn()
   IssueId: number;

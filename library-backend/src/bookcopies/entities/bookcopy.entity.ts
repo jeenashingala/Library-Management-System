@@ -7,7 +7,7 @@ export enum CopyStatus {
   LOST = 'Lost',
 }
 
-@Entity('BookCopies')
+@Entity('bookcopies')
 export class Bookcopy {
   @PrimaryGeneratedColumn()
   CopyId: number;

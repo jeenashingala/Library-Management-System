@@ -1,5 +1,5 @@
 import { Entity, Column, PrimaryGeneratedColumn } from "typeorm";
-@Entity('CATEGORIES')
+@Entity('categories')
 export class Category {
     @PrimaryGeneratedColumn()
     categoryId: number;

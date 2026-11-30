@@ -1,7 +1,7 @@
 import { Entity, Column, PrimaryGeneratedColumn, ManyToOne, JoinColumn } from "typeorm";
 import { Author } from "../../authors/entities/author.entity.js";
 import { Category } from "../../categories/entities/category.entity.js";
-@Entity('BOOKS')
+@Entity('books')
 export class Book {
     @PrimaryGeneratedColumn()
   bookId: number;

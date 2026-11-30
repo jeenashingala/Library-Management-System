@@ -5,7 +5,7 @@ export enum MemberStatus{
     INACTIVE = 'Inactive',
 }
 
-@Entity('Members')
+@Entity('members')
 export class Member {
     @PrimaryGeneratedColumn()
     member_id: number;

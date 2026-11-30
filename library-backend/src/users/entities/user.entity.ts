@@ -6,7 +6,7 @@ export enum UserRole {
   MEMBER = 'Member',
 }
 
-@Entity('USERS')
+@Entity('users')
 export class User {
   @PrimaryGeneratedColumn()
   user_id: number;
